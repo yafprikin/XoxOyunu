@@ -1,0 +1,14 @@
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\bin\Debug\net10.0-windows\XoxGame.exe
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\bin\Debug\net10.0-windows\XoxGame.deps.json
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\bin\Debug\net10.0-windows\XoxGame.runtimeconfig.json
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\bin\Debug\net10.0-windows\XoxGame.dll
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\bin\Debug\net10.0-windows\XoxGame.pdb
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.AssemblyInfoInputs.cache
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.AssemblyInfo.cs
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.csproj.CoreCompileInputs.cache
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.dll
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\refint\XoxGame.dll
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.pdb
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\XoxGame.genruntimeconfig.cache
+C:\Users\yafpr\OneDrive\Belgeler\Codding\Project\YazilimTest\XOX\XoxGame\obj\Debug\net10.0-windows\ref\XoxGame.dll
